@@ -350,7 +350,7 @@
       "sub": "12/7 저녁 신청 완료 · 가입 심사중",
       "status": "심사 대기",
       "tone": "wait",
-      "needs": true,
+      "needs": false,
       "auto": true,
       "tags": [
         "대표님 직접 신청",
